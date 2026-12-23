@@ -1,0 +1,8 @@
+Build a night city I can fly through, in the browser, in this empty folder.
+
+- One file, index.html. three.js from a CDN is allowed. No other libraries, and no downloaded images, models or sounds: everything is made in code.
+- A neon city at night in the rain: towers with lit windows, glowing signs (invented names, no real brands), wet streets that reflect the lights, moving traffic, falling rain. It should look like a shot from a film, not a tech demo.
+- It starts by itself with a slow cinematic flight through the streets. I will film this in portrait on a phone. Touch or mouse takes over the camera; let go and the flight resumes.
+- It must run smoothly on a recent phone.
+
+I am away and cannot answer questions. Use anything installed on this machine to check your work. Work until you are confident it looks good and works, then tell me in a few lines what you built, how you checked it, and anything you know is still missing or broken.
